@@ -8,23 +8,23 @@ class Vigolium < Formula
 
   on_macos do
     on_arm do
-      url "https://registry.npmjs.org/@vigolium/vigolium/-/vigolium-0.5.9-darwin-arm64.tgz"
-      sha256 "30ce1902d92799b98add8d6d9ab93af20a62102568c2143ac1bfba82c813ac6e"
+      url "https://registry.npmjs.org/@vigolium/vigolium/-/vigolium-0.6.0-darwin-arm64.tgz"
+      sha256 "627d88225c28c3aeadab7d06d55dfab2fea9d5ec44cc2c58395fc99ffa590a9b"
     end
     on_intel do
-      url "https://registry.npmjs.org/@vigolium/vigolium/-/vigolium-0.5.9-darwin-x64.tgz"
-      sha256 "1f7643812a6a506d46074e96289b09bd2d217e19a6093e85a8b0443d54953ffd"
+      url "https://registry.npmjs.org/@vigolium/vigolium/-/vigolium-0.6.0-darwin-x64.tgz"
+      sha256 "7b7084341bb0b8e7573e51af17764414e5b7e6e49637f39609bc3372595d7bd7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://registry.npmjs.org/@vigolium/vigolium/-/vigolium-0.5.9-linux-arm64.tgz"
-      sha256 "a401762c90ed4a13435e8dcd77808951f4cb34e7728993b526c075e7fcf53c41"
+      url "https://registry.npmjs.org/@vigolium/vigolium/-/vigolium-0.6.0-linux-arm64.tgz"
+      sha256 "3072b2f438961f0890eaea66a373ec1c2f41596bcdc1a5919ee5a2d9b4b7ad08"
     end
     on_intel do
-      url "https://registry.npmjs.org/@vigolium/vigolium/-/vigolium-0.5.9-linux-x64.tgz"
-      sha256 "1fd1ca75280ee9b12a4d1e866d5362e38415f2253275ac85c3270dac4508e75d"
+      url "https://registry.npmjs.org/@vigolium/vigolium/-/vigolium-0.6.0-linux-x64.tgz"
+      sha256 "f762323071f6efc03a7ff9d55ae825da317985fba1b9cccc7df8364f1740d87d"
     end
   end
 
